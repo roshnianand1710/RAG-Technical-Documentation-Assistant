@@ -1,0 +1,36 @@
+# === SECRET FILES - NEVER COMMIT ===
+.env
+
+# === Python virtual environment ===
+venv/
+.venv/
+env/
+
+# === Python cache files (auto-generated, not needed) ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# === Test/coverage output ===
+.pytest_cache/
+.coverage
+htmlcov/
+
+# === VS Code settings (optional: keep if you want to share settings) ===
+.vscode/
+
+# === Mac system files ===
+.DS_Store
+
+# === Processed data (embeddings are large binary files) ===
+data/processed/*.index
+data/processed/*.pkl
+
+# === Uploaded raw files (may be sensitive) ===
+data/raw/
+
+# === Build artifacts ===
+dist/
+build/
+*.egg-info/

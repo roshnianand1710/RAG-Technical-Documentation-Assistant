@@ -1,0 +1,31 @@
+# Web framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# OpenAI SDK (for embeddings + chat)
+openai==1.30.1
+
+# PDF text extraction
+pypdf==4.2.0
+
+# Environment variable loading
+python-dotenv==1.0.1
+
+# Data validation
+pydantic>=2.7.1
+pydantic-settings>=2.2.1
+
+# Numerical computing (for vector math / FAISS)
+numpy>=1.26.4
+
+# Local vector search (optional; app uses numpy by default on macOS)
+# faiss-cpu>=1.8.0
+
+# File upload support in FastAPI
+python-multipart==0.0.9
+
+# Testing
+pytest==8.2.0
+httpx==0.27.0
+
+sentence-transformers>=3.0.0
